@@ -1,0 +1,63 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: black;
+    color: white;
+    text-align: center;
+    overflow: hidden;
+}
+
+canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    pointer-events: none; /* 🔥 IMPORTANT */
+}
+
+body {
+    margin: 0;
+    background: black;
+    overflow: hidden;
+}
+
+.hidden {
+    display: none;
+}
+
+#start-screen {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 18px;
+    background: hotpink;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    color: white;
+}
+
+.letter {
+    width: 300px;
+    height: 200px;
+    background: white;
+    color: black;
+    margin: 30px auto;
+    border-radius: 10px;
+    transform: rotateX(90deg);
+    transform-origin: top;
+    transition: transform 1s ease;
+}
+
+.letter.open {
+    transform: rotateX(0deg);
+}
+
+.letter-content {
+    padding: 20px;
+}
